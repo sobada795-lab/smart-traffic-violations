@@ -1,0 +1,6 @@
+# Colab (Python 3, T4 GPU). Torch, OpenCV, numpy, pandas come with Colab.
+ultralytics
+paddlepaddle-gpu
+paddleocr
+lap
+filterpy

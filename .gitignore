@@ -1,0 +1,15 @@
+# data, models and outputs live on Google Drive, not in git
+data/
+models/
+test_videos/
+db/
+company_test/
+*.pt
+*.db
+*.mp4
+*.asf
+*.avi
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
